@@ -5,9 +5,6 @@
 The Bright TV Viewership Analysis Project is a data analytics case study focused on understanding audience viewing patterns, engagement trends, and performance metrics for Bright TV.
 The objective of this project is to transform raw viewership data into meaningful insights that can support business decisions, improve audience retention, and identify opportunities for content growth.
 
-🌐 **Project Dashboard:**
-
-
 ## Project Objectives
 - Analyze Bright TV viewership statistics.
 - Identify audience trends and viewing behaviors.
@@ -34,4 +31,5 @@ This project may utilize the following tools and technologies:
 - Python for data processing and visualization
 - Web-based dashboard for presenting insights.
   Loveable dashboard can be accessible via the below link
+  🌐 **Link to Loveable Dashboard:**
 [https://brighttv-growth-hub.lovable.app](https://brighttv-growth-hub.lovable.app/)
